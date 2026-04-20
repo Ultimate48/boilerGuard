@@ -41,7 +41,7 @@ export default function Dashboard() {
   return (
     <div style={{ padding: 24, maxWidth: 1400, margin: '0 auto', animation: 'fadeSlideIn 0.4s ease' }}>
       {/* Header */}
-      <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 24 }}>
+      <div className="dash-header" style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 24 }}>
         <div>
           <h1 style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 800, fontSize: 28, letterSpacing: 3, color: '#e8e8e8' }}>
             LIVE DASHBOARD
@@ -68,17 +68,17 @@ export default function Dashboard() {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 200px', gap: 20 }}>
+      <div className="dash-layout" style={{ display: 'grid', gridTemplateColumns: '1fr 200px', gap: 20 }}>
         <div>
           {/* Gauges Grid */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16, marginBottom: 20 }}>
+          <div className="gauge-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16, marginBottom: 20 }}>
             {['temperature', 'pressure', 'waterLevel', 'gasLevel', 'phLevel', 'conductivity'].map(key => (
               <GaugeCard key={key} sensorKey={key} />
             ))}
           </div>
 
           {/* Live feed charts */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
+          <div className="spark-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
             {[
               { key: 'temperature', color: '#ff6d00', label: 'TEMPERATURE TREND' },
               { key: 'pressure', color: '#ff1744', label: 'PRESSURE TREND' },

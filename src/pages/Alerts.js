@@ -27,7 +27,7 @@ export default function Alerts() {
   return (
     <div style={{ padding: 24, maxWidth: 1200, margin: '0 auto', animation: 'fadeSlideIn 0.4s ease' }}>
       {/* Header */}
-      <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 24 }}>
+      <div className="alert-header" style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 24 }}>
         <div>
           <h1 style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 800, fontSize: 28, letterSpacing: 3, color: '#e8e8e8' }}>
             ALERT CENTER
@@ -36,7 +36,7 @@ export default function Alerts() {
             REAL-TIME · SAFETY EVENTS · INCIDENT LOG
           </div>
         </div>
-        <div style={{ display: 'flex', gap: 12 }}>
+        <div className="alert-pills" style={{ display: 'flex', gap: 12 }}>
           {[
             { key: 'danger', count: alerts.filter(a => a.status === 'danger').length, color: '#ff1744', label: 'CRITICAL' },
             { key: 'warn', count: alerts.filter(a => a.status === 'warn').length, color: '#ff9800', label: 'WARNINGS' },

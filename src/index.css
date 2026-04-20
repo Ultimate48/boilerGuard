@@ -66,3 +66,51 @@ body {
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+
+/* ── Responsive overrides ── */
+@media (max-width: 768px) {
+  /* Dashboard: main 2-col → 1-col */
+  .dash-layout       { grid-template-columns: 1fr !important; }
+  /* Dashboard: gauge 3-col → 2-col */
+  .gauge-grid        { grid-template-columns: repeat(2, 1fr) !important; }
+  /* Dashboard: sparklines 2-col → 1-col */
+  .spark-grid        { grid-template-columns: 1fr !important; }
+  /* Dashboard: header flex → column */
+  .dash-header       { flex-direction: column !important; gap: 12px !important; }
+
+  /* Analytics: stat 4-col → 2-col */
+  .stat-grid         { grid-template-columns: repeat(2, 1fr) !important; }
+  /* Analytics: multi-sensor 2-col → 1-col */
+  .sensor-grid       { grid-template-columns: 1fr !important; }
+  /* Analytics: maintenance 3-col → 2-col */
+  .maint-grid        { grid-template-columns: repeat(2, 1fr) !important; }
+  /* Analytics: header flex → column */
+  .analytics-header  { flex-direction: column !important; gap: 12px !important; }
+
+  /* Alerts: stat pills wrap */
+  .alert-header      { flex-direction: column !important; gap: 12px !important; }
+  .alert-pills       { flex-wrap: wrap !important; }
+
+  /* About: 2-col sections → 1-col */
+  .about-split       { grid-template-columns: 1fr !important; }
+  /* About: team 5-col → 3-col */
+  .team-grid         { grid-template-columns: repeat(3, 1fr) !important; }
+
+  /* Navbar: hide non-essential labels */
+  .nav-status-label  { display: none !important; }
+
+  /* Control panel: full width on mobile */
+  .control-panel     { right: 8px !important; left: 8px !important; width: auto !important; }
+  .control-btn       { right: 8px !important; bottom: 16px !important; }
+
+  /* Flow steps: wrap */
+  .flow-steps        { flex-wrap: wrap !important; justify-content: center !important; }
+  .flow-arrow        { display: none !important; }
+}
+
+@media (max-width: 480px) {
+  .gauge-grid        { grid-template-columns: repeat(2, 1fr) !important; }
+  .team-grid         { grid-template-columns: repeat(2, 1fr) !important; }
+  .stat-grid         { grid-template-columns: 1fr !important; }
+  .maint-grid        { grid-template-columns: 1fr !important; }
+}

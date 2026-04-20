@@ -82,7 +82,7 @@ export default function Analytics() {
       </div>
 
       {/* Stats row */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginBottom: 20 }}>
+      <div className="stat-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginBottom: 20 }}>
         <StatBox label="CURRENT" value={sensors[selected]} unit={cfg.unit} color={cfg.color} />
         <StatBox label="AVERAGE" value={avg} unit={cfg.unit} color="#888" />
         <StatBox label="MAX" value={mx} unit={cfg.unit} color="#ff6d00" />
@@ -119,7 +119,7 @@ export default function Analytics() {
         <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 600, fontSize: 11, letterSpacing: 2, color: '#555', marginBottom: 12 }}>
           MULTI-SENSOR OVERVIEW
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
+        <div className="sensor-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
           {SENSORS_CONFIG.slice(0, 4).map(s => (
             <div key={s.key} style={{ background: '#0a0a0a', borderRadius: 6, padding: '10px 12px' }}>
               <div style={{ fontFamily: 'Share Tech Mono, monospace', fontSize: 9, color: s.color, marginBottom: 6, letterSpacing: 1 }}>
@@ -141,7 +141,7 @@ export default function Analytics() {
         <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 700, fontSize: 13, letterSpacing: 2, color: '#00c853', marginBottom: 14 }}>
           ✓ PREDICTIVE MAINTENANCE ASSESSMENT
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
+        <div className="maint-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
           {[
             { label: 'Scaling Risk', value: sensors.conductivity > 3000 ? 'HIGH' : sensors.conductivity > 2000 ? 'MEDIUM' : 'LOW', color: sensors.conductivity > 3000 ? '#ff1744' : sensors.conductivity > 2000 ? '#ff9800' : '#00c853' },
             { label: 'Corrosion Risk', value: sensors.phLevel > 9.5 || sensors.phLevel < 7 ? 'HIGH' : 'LOW', color: sensors.phLevel > 9.5 ? '#ff9800' : '#00c853' },

@@ -83,7 +83,7 @@ export default function Navbar() {
           animation: systemStatus !== 'safe' ? 'pulse-danger 1s infinite' : 'none',
           boxShadow: `0 0 8px ${color}`,
         }} />
-        <span style={{
+        <span className="nav-status-label" style={{
           fontFamily: 'Share Tech Mono, monospace',
           fontSize: 11, color: color, letterSpacing: 1,
         }}>{STATUS_LABEL[systemStatus]}</span>

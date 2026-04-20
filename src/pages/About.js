@@ -74,7 +74,7 @@ export default function About() {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, marginBottom: 24 }}>
+      <div className="about-split" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, marginBottom: 24 }}>
         {/* Problem Stats */}
         <div style={{ background: '#0f0f0f', border: '1px solid #1e1e1e', borderRadius: 10, padding: 24 }}>
           <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 700, fontSize: 14, letterSpacing: 2, color: '#ff1744', marginBottom: 16 }}>
@@ -111,7 +111,7 @@ export default function About() {
         <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 700, fontSize: 14, letterSpacing: 2, color: '#ffd600', marginBottom: 20 }}>
           HOW IT WORKS — SYSTEM FLOW
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 0, overflowX: 'auto' }}>
+        <div className="flow-steps" style={{ display: 'flex', alignItems: 'center', gap: 0, overflowX: 'auto' }}>
           {[
             { step: '01', label: 'Sensors', desc: 'Monitor temp, pressure, water, gas, pH, conductivity' },
             { step: '02', label: 'Microcontroller', desc: 'Arduino Mega / Raspberry Pi processes all data' },
@@ -131,7 +131,7 @@ export default function About() {
                 <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 700, fontSize: 13, color: '#ccc', marginBottom: 4 }}>{label}</div>
                 <div style={{ fontFamily: 'Exo 2, sans-serif', fontSize: 10, color: '#555', lineHeight: 1.4 }}>{desc}</div>
               </div>
-              {i < 4 && <div style={{ width: 40, height: 1, background: '#ff3d0033', flexShrink: 0, margin: '0 4px', marginTop: -30 }}>
+              {i < 4 && <div className="flow-arrow" style={{ width: 40, height: 1, background: '#ff3d0033', flexShrink: 0, margin: '0 4px', marginTop: -30 }}>
                 <div style={{ textAlign: 'center', marginTop: -6, color: '#ff3d0055', fontSize: 10 }}>→</div>
               </div>}
             </React.Fragment>
@@ -144,7 +144,7 @@ export default function About() {
         <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 700, fontSize: 14, letterSpacing: 2, color: '#e8e8e8', marginBottom: 20 }}>
           THE TEAM
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 12 }}>
+        <div className="team-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 12 }}>
           {TEAM.map(({ name, role, color }) => (
             <div key={name} style={{
               background: `${color}08`,

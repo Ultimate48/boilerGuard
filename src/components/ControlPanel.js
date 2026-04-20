@@ -15,7 +15,7 @@ export default function ControlPanel() {
   return (
     <>
       {/* Toggle button */}
-      <button onClick={() => setOpen(o => !o)} style={{
+      <button onClick={() => setOpen(o => !o)} className="control-btn" style={{
         position: 'fixed', bottom: 24, right: 24,
         background: open ? '#ff3d00' : '#1a1a1a',
         border: `1px solid ${open ? '#ff3d00' : '#333'}`,
@@ -36,7 +36,7 @@ export default function ControlPanel() {
 
       {/* Panel */}
       {open && (
-        <div style={{
+        <div className="control-panel" style={{
           position: 'fixed', bottom: 72, right: 24,
           width: 300,
           background: '#0f0f0f',
