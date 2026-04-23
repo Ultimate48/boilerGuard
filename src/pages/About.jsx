@@ -145,9 +145,6 @@ export default function About() {
               <div style={{ fontFamily: "'Barlow Condensed'", fontWeight: 700, fontSize: 15, letterSpacing: 1, marginBottom: 2 }}>
                 {name}
               </div>
-              <div style={{ fontFamily: "'Share Tech Mono'", fontSize: 9, color: `hsl(${i * 36}, 60%, 50%)`, letterSpacing: 1, marginBottom: 4 }}>
-                {role.toUpperCase()}
-              </div>
               <div style={{ fontFamily: "'Barlow'", fontSize: 11, color: '#555', lineHeight: 1.4 }}>
                 {detail}
               </div>
