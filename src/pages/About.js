@@ -159,7 +159,6 @@ export default function About() {
                 fontFamily: 'Rajdhani, sans-serif', fontWeight: 800, fontSize: 14, color,
               }}>{name[0]}</div>
               <div style={{ fontFamily: 'Rajdhani, sans-serif', fontWeight: 700, fontSize: 14, color: '#ccc', letterSpacing: 0.5 }}>{name}</div>
-              <div style={{ fontFamily: 'Exo 2, sans-serif', fontSize: 9, color: '#555', marginTop: 3, lineHeight: 1.4 }}>{role}</div>
             </div>
           ))}
         </div>
